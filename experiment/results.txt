@@ -1,0 +1,18 @@
+SHA256 of 839 rows as little-endian float64 f762903ae527094227e234748bfcb4b9822712383132e13b487f60eb28d6e935
+Block, threshold, rectangles, finest denominator, minimum lower sum: (2, 2) 0.22 1741 512 0.220024368165
+Block, threshold, rectangles, finest denominator, minimum lower sum: (2, 3) 0.12 880 1024 0.120007038567
+Block, threshold, rectangles, finest denominator, minimum lower sum: (3, 3) 0.22 765 128 0.220129910659
+N, kept, first and last centres, weight sum: 839 783 20.0 46.1875 0.7821675180377735
+Weighted estimate, diagonal sigma, ratio: -9.119306416354008e-09 7.658795310220477e-09 -1.1906972372253526
+Clipped one-sided Gaussian illustration (Y, A): 1.2597597244095071e-08 0.04592314959241793
+Unclipped Gaussian illustration (Y, A): 3.4782908277410634e-09 0.02413074621053066
+A if gain=0.919: 0.047904235133542215
+rho, sigma, clipped A: -0.15 6.472177123548859e-09 0.042215956313928896
+rho, sigma, clipped A: 0.15 8.684769109718529e-09 0.048902444986295646
+CMB/BBN using LVK reference, then Goldstein-Hill:
+h^2 Omega total, full-band A: 1.3e-06 0.5041698583386008
+h^2 Omega total, full-band A: 5.991999999999999e-07 0.3422875509966315
+CMB/BBN lower signal for A=0.01: 5.11434e-10
+A in centred octave for unit-width lognormal with total amplitude 0.05:
+0.013554415526346428
+Input scale (1/Mpc), from f=c*k/(2*pi) today: 1.2934203997033174e+16

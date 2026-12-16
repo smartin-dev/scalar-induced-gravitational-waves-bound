@@ -1,0 +1,192 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=25mm,bottom=25.5mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,mathpazo}
+\usepackage{amsmath,amssymb,mathtools,microtype,graphicx,booktabs,xcolor,array,tabularx}
+\usepackage{fancyhdr,titlesec,caption}
+\definecolor{ink}{HTML}{15334A}
+\definecolor{sea}{HTML}{00695F}
+\definecolor{mid}{HTML}{465E70}
+\definecolor{pale}{HTML}{EAF4F2}
+\definecolor{rust}{HTML}{A44420}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={Scalar-induced gravitational waves. Prior work and an O4a data exercise},
+ pdfauthor={Sergio Martín},pdfsubject={Project author and coordinator: Sergio Martín. Research, mathematical development, code and writing generated with OpenAI ChatGPT. Open for scientific review. v0.1.0},pdfkeywords={scalar-induced gravitational waves, open for scientific review, primordial curvature, v0.1.0},pdfcreator={Sergio Martín, project coordinator, with OpenAI ChatGPT}]{hyperref}
+\setlength{\parindent}{0em}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\fontsize{20}{24}\selectfont\bfseries\color{ink}}{}{0em}{}
+\titleformat{\subsection}{\large\bfseries\color{ink}}{}{0em}{}
+\titlespacing*{\section}{0pt}{4pt}{7pt}
+\titlespacing*{\subsection}{0pt}{8pt}{1pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{mid}COSMOLOGY\quad /\quad RESEARCH COMPANION}
+\fancyhead[R]{\footnotesize\sffamily\color{sea}16 DEC 2026}
+\renewcommand{\headrulewidth}{0.35pt}
+\fancyfoot[L]{\footnotesize\sffamily\color{mid}v0.1.0\quad /\quad Open for scientific review}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage\quad /\quad 6}
+\newcommand{\arx}[2]{\href{https://arxiv.org/abs/#1}{#2}}
+\newcommand{\eyebrow}[1]{\par{\sffamily\bfseries\footnotesize\color{sea}#1}\par}
+\newcommand{\note}[1]{\par\medskip\begingroup\setlength{\fboxsep}{10pt}\colorbox{pale}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\color{ink}#1}}\endgroup\par}
+\newcommand{\olink}{\href{https://dcc.ligo.org/LIGO-G2502630/public}{LIGO-G2502630-v1}}
+\newcommand{\lvk}{\arx{2510.26848}{LVK, O1--O4a}}
+\newcommand{\lfull}{\href{https://eprints.whiterose.ac.uk/id/eprint/247559/1/dlfv-z6m2.pdf\#page=20}{LVK Table IX}}
+\newcommand{\ra}[1]{\renewcommand{\arraystretch}{#1}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\raggedbottom
+\begin{document}
+\eyebrow{01\quad /\quad RESEARCH ASSESSMENT}
+{\fontsize{24}{28}\selectfont\bfseries\color{ink}Scalar-induced gravitational waves\\[2pt]Prior work and an O4a data exercise\par}
+\vspace{3pt}
+\noindent{\sffamily\color{ink}\textbf{Sergio Martín}\quad\small Project author and coordinator\par}
+{\noindent\small\color{mid}Research, mathematics, code and text generated with OpenAI's ChatGPT.\par}
+\note{\textbf{Assessment.} The most promising contribution is the proposed proof of a minimum over an entire class of spectra in two specified bands. The search found no equivalent theorem among the sources examined. Scientific priority and correctness both remain open to independent assessment.}
+
+\subsection*{The question}
+How weak can the induced signal be if the total curvature power in a given octave is fixed? The companion manuscript, \textit{A sharp finite-band lower bound on scalar-induced gravitational waves}, assumes Gaussian adiabatic perturbations and an ideal radiation fluid in general relativity. It uses the late-time, oscillation-averaged second-order response. For a reference wavenumber $P$, the scalar power $A$ and the induced energy fraction $E$ during radiation domination are
+\[
+ A=\int_{P}^{2P}\mathcal P_\zeta(k)\,d\ln k,\qquad
+ E=\int_P^{4P/\sqrt3}\Omega_{\rm GW}^{\rm rad}(k)\,d\ln k .
+\]
+The proposed sharp inequality is $E\ge C_*A^2$ with $0.3157<C_*<0.3159$. Numerical quadrature gives $C_*\simeq0.315799$. The minimizing probability measure places approximately $48.545\%$ of its mass at $P$ and the rest at $2P$. Smooth spectra can approach the minimum with two increasingly narrow peaks. The resulting energy is about $20.28\%$ below the minimum for a single line in the same band.
+
+\subsection*{What the comparison adds}
+\textbf{Prior work.} The radiation kernel, resonances from several peaks and flexible spectral reconstructions are established results. The global interpolation inequality is the main claim to test against the literature (page 2).
+
+\textbf{Data.} Bounds on extra radiation give a weak formal ceiling. A separate exercise uses a public Hanford--Livingston cross-correlation spectrum. Allowing for the historical O4a frequency mask gives an illustrative scale of $A\sim0.046$ under a simplified model (pages 3--5). Detector response and perturbative validity still need to be tested.
+
+\textbf{Independent review.} Page 6 lists concrete tests for the proof, the numerical work and the observational assumptions. Readers are invited to send counterexamples and relevant prior results through the project repository.
+
+\vfill
+{\footnotesize\color{mid}Green links point to primary sources and public data. The observational exercise was developed after the theoretical manuscript and is presented separately. The analysis has not undergone independent peer review.}
+\newpage
+\eyebrow{02\quad /\quad LITERATURE REVIEW}
+\section*{What might be original?}
+An earlier result could use another normalization. The search targeted bounds valid for every nonnegative distribution in an octave with the same output window, including general results that cover this window as a special case. Of particular interest are sharp constants and conditions for equality.
+
+\begingroup\small\ra{1.22}
+\begin{tabularx}{\linewidth}{@{}P{.305\linewidth}Y@{}}
+\toprule
+\textbf{Sources} & \textbf{Overlap and remaining question}\\
+\midrule
+\arx{1804.08577}{Kohri and Terada} and \arx{2109.01398}{Domènech} & The radiation kernel and conversion to a tensor spectrum are established. The change of variables in the manuscript puts the integrated functional into a form suitable for minimization.\\
+\arx{1901.10152}{Cai et al.} and \arx{2005.12306}{Pi and Sasaki} & Resonances, cross terms and the effect of peak width are known. Optimizing the weights of two fixed lines is elementary. The substantive question is how to exclude all other distributions.\\
+\arx{2607.10730}{Chen and Liu} & A logarithmic box may have exactly the input width used here. It is one particular admissible distribution.\\
+\arx{1903.11843}{Ben-Dayan et al.} and \arx{2210.03476}{Cang et al.} & Both relate integrated energy to primordial power. The approximation involving $\int\mathcal P_\zeta^2\,d\ln k$ differs from $(\int\mathcal P_\zeta\,d\ln k)^2$. The second study adopts lognormal profiles.\\
+\arx{2308.05632}{Yi, You and Wu}, \arx{2501.11320}{El Gammal et al.} and \arx{2505.22534}{Ghaleb et al.} & Flexible reconstructions or forecasts use nodes, bins or splines. The proposed inequality ranges over a continuous family of measures, including atomic limits.\\
+\arx{2611.00873}{Yu, Zhou and Tang}, sections 3--4 and conclusions & The closest comparison in the search constructs distinct signals under primordial black hole abundance constraints and compares integrated windows. Their global extrema remain open. The present problem fixes the scalar mass $A$.\\
+\bottomrule
+\end{tabularx}\par\endgroup
+
+\subsection*{The assertion to scrutinize}
+The pointwise inequality $K(p,q)\ge B(p,q)$, where $B$ interpolates the four corner values of the integrated pair kernel $K$, implies a minimum supported at the endpoints. Strictness away from the corners establishes uniqueness. The numerical certificate depends on the analytic steps, especially the derivative arguments near the corners.
+
+\subsection*{Scope of the search}
+{\small The search used an arXiv full-text index and web searches targeting INSPIRE records, publishers and collaboration documents. The main log records 49 queries and 378 hits, including repeated and unrelated records. A separate table compares 41 selected documents drawn from these results and further direct lookups. The review examined abstracts and relevant passages, checking key equations and tables directly. Coverage is incomplete. Some records were assessed from abstracts or indexed passages only. This search cannot rule out equivalent results in unindexed work or under different notation.}
+\newpage
+\eyebrow{03\quad /\quad COSMOLOGICAL CONSTRAINTS}
+\section*{Comparison with observations}
+\subsection*{Extra radiation and primordial nucleosynthesis}
+At LIGO frequencies, assuming the standard thermal history and $g_*=g_{*s}=106.75$, \href{https://eprints.whiterose.ac.uk/id/eprint/247559/1/dlfv-z6m2.pdf\#page=19}{LVK equation 36} gives approximately $h^2\Omega_{\rm GW,0}=r\,\Omega_{\rm GW}^{\rm rad}$ with $r=1.62\times10^{-5}$. Here $h=H_0/(100\,\mathrm{km\,s^{-1}\,Mpc^{-1}})$ and the subscript 0 denotes the present epoch. If a global energy limit $U$ covers the complete output band, positivity gives
+\[
+ r\,(0.3157)\,A^2\ \le\ h^2\!\int_{\rm band}\Omega_{\rm GW,0}\,d\ln f\ \le\ U .
+\]
+\begingroup\small\ra{1.25}
+\begin{tabularx}{.985\linewidth}{@{}Yrr@{}}
+\toprule
+\textbf{Origin of the energy budget} & $U$ & $\sqrt{U/(0.3157r)}$\\
+\midrule
+Cosmological reference in \lvk{} ($2\sigma$) & $1.30\times10^{-6}$ & $0.504$\\
+\arx{2603.13226}{Goldstein and Hill}, eq. 5, $\Delta N_{\rm eff}<0.107$ (95\,\%) & $5.99\times10^{-7}$ & $0.342$\\
+\bottomrule
+\end{tabularx}\par\endgroup
+The second row uses the \arx{1508.02393}{adiabatic radiation equivalence}, $U\simeq5.6\times10^{-6}\Delta N_{\rm eff}$. It assumes waves present before nucleosynthesis, free propagation and additional positive radiation without compensating effects. The entire budget is allocated to the waves. This conversion inherits the original model and prior. At $A=0.01$ the guaranteed floor is $5.11\times10^{-10}$, about 1,170 times below the second budget. Extrapolating the second-order prediction to amplitudes as large as those in the last column lacks a demonstrated perturbative justification.
+
+\subsection*{Interferometers and pulsar timing}
+At $k_*=10^{17}\,\mathrm{Mpc}^{-1}$, \lfull{} reports 95\% bounds of $0.01$ for a line and $0.05$ for a lognormal of width $\Delta=1$. These refer to total template area. A geometrically centred octave of that lognormal contains a fraction $\operatorname{erf}[\ln 2/(2\sqrt 2)]\simeq0.2711$, corresponding to $0.01355$ for a total of $0.05$. The reference scale differs from the one used on page 4 and exterior power also contributes.
+
+The \href{https://dcc.ligo.org/public/0207/P2600217/010/O4bc1_Isotropic.pdf\#page=19}{O1--O4c1 results, Table IV}, give $2.8\times10^{-9}$ for a flat background with a log-uniform prior and $7.4\times10^{-9}$ with a uniform prior. Neither quantity supplies a shape-uniform band integral. Interpreting \arx{2308.05632}{pulsar timing data} also requires a timing response, treatment of astrophysical backgrounds and, when relevant, the thermal evolution through the QCD transition.
+
+\note{\textbf{Physical limitation.} In the preprint by \arx{2612.13329}{Ning et al.}, equation 8 and figure 4, the simulated integrated power for a narrow peak at $A_\zeta=0.01$ is about 84\% of the second-order prediction. Their integration window differs. The ratio illustrates theoretical uncertainty and cannot be used as a universal correction.}
+\newpage
+\eyebrow{04\quad /\quad EXPLORATORY PUBLIC DATA TEST}
+\section*{An octave starting at 20 Hz}
+This exercise uses the Hanford--Livingston baseline from O4a, the first part of the fourth observing run. The data are the first 839 numerical rows of the \href{https://dcc.ligo.org/public/0204/G2502630/001/C_O4a_HL.txt}{cross-correlation spectrum} in \olink. The \href{https://ligo.org/science-summaries/o4bc1_stoch_isotropic/}{O4c1 update} revised the rejected frequencies. This calculation retains the historical O4a mask supplied with the file.
+
+The 20 Hz analysis threshold sets $P\simeq1.293\times10^{16}\,\mathrm{Mpc}^{-1}$ using $f=ck/(2\pi)$ today. The scalar octave corresponds to 20--40 Hz. The tensor band ends at $80/\sqrt{3}=46.18802\ldots$ Hz. Bin centres have spacing $\delta f=1/32$ Hz up to $46.1875$ Hz. The mask $m_i$ retains 783 bins and rejects 56. Both endpoint bins receive full weight. For estimates $\hat C_i$ and errors $s_i$ in units of $\Omega_{\rm GW,0}$ define
+\[
+ w_i=m_i\delta f/f_i,\qquad \widehat Y=\sum_i w_i\hat C_i,\qquad
+ \sigma_{\rm diag}^2=\sum_iw_i^2s_i^2.
+\]
+\begin{center}
+\includegraphics[width=.94\linewidth]{diagnostic.pdf}
+\end{center}
+{\small\color{mid}\textbf{Figure 1.} Contributions grouped by 1 Hz with a partial final group. Vertical bars show one standard error under diagonal covariance. Blue and orange in the lower strip show retained and excluded centres, respectively. Calculated from public LVK data.}
+
+\textbf{Result.} $\widehat Y=-9.119\times10^{-9}$, $\sigma_{\rm diag}=7.659\times10^{-9}$ and $\widehat Y/\sigma_{\rm diag}=-1.19$. Noise can give a negative cross-correlation even for positive physical energy. The measurement is consistent with noise under this model. The 27--28 Hz group contributes $-8.40\times10^{-9}$, about 92\% of the net negative estimate, and remains in the analysis.
+
+\textbf{Illustrative scale.} To avoid tightening the result through a negative fluctuation, take $U_Y=\max(0,\widehat Y)+1.645\,\sigma_{\rm diag}\simeq1.26\times10^{-8}$. With $h=0.679$, the transfer factor above and the discrete bound on page 5, $\sqrt{h^2U_Y/(0.17r)}\simeq0.0459$. The multiplier uses a one-sided Gaussian quantile. Actual coverage remains untested. This assumes a weak signal, no instrumental bias and nonnegative mean foregrounds.
+
+{\small\textbf{Sensitivity.} Leaving the fluctuation unclipped gives $0.0241$. Introducing a correlation of $\pm0.15$ only between adjacent original bins moves the clipped scale between $0.0422$ and $0.0489$. A gain of $0.919$, motivated by \arx{2508.20721}{O4a calibration uncertainty}, gives $0.0479$. These separate stress tests do not estimate actual systematic errors.}
+\newpage
+\eyebrow{05\quad /\quad SUPPLEMENTARY MATHEMATICAL CHECK}
+\section*{A bound with missing frequencies}
+The manuscript's $0.3157$ requires an unweighted continuous integral. For point sampling with the O4a mask, the manuscript's own optimal mixture gives approximately $0.30057$ in radiation-era units for the discrete sum. This illustrates why carrying over the original coefficient can fail. The calculation below is a separate exploratory extension.
+
+\subsection*{Response model}
+Each retained bin is assumed to measure a normalized nonnegative average supported in $[f_i-\delta f/2,f_i+\delta f/2]$. This includes point sampling wherever finite. Whether the actual response with Hann windows and filtering satisfies this assumption for narrow features remains to be demonstrated.
+
+For $p,q\in[1,2]$, $s=f/(20\,\mathrm{Hz})$, $b=(p^2+q^2)/(2pq)$ and $x=3s^2/(2pq)-b$, equations 6--9 of the manuscript and $dx/d\ln f=2(x+b)$ give the response per unit of $d\ln f$,
+\[
+ D(x,b)=\frac{[9-(x-2b)^2]_+^2}{18(x+b)}W(x),\;
+ W(x)=\frac{x^2}{4}\left[H(x)^2+\pi^2 x^2\mathbf1_{x<1}\right],\;
+ H(x)=2+x\ln\left|\frac{1-x}{1+x}\right|.
+\]
+We bound $K_m=\sum_i w_i\langle D\rangle_i$ from below for every pair. The check allows an arbitrary distribution within each half of the octave.
+
+\begingroup\small\ra{1.17}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+\textbf{Pair block} & \textbf{Rectangles} & \textbf{Smallest lower sum} & \textbf{Bound used}\\
+\midrule
+Both in $[1,1.5]$ & 1,741 & $0.22002436\ldots$ & $0.22$\\
+One in each half & 880 & $0.12000703\ldots$ & $0.12$\\
+Both in $[1.5,2]$ & 765 & $0.22012991\ldots$ & $0.22$\\
+\bottomrule
+\end{tabularx}\par\endgroup
+Let $t$ be the fraction of $A$ in the lower half, assigning any atom at $1.5$ once. A lower bound on the coefficient of $A^2$ is
+\[
+ 0.22[t^2+(1-t)^2]+0.24t(1-t)=0.17+0.20(t-1/2)^2.
+\]
+Exterior power can be dropped by positivity. For the mean induced signal, $h^2Y_{\rm SIGW}\ge r\,0.17 A^2$ under these assumptions. The coefficient is conservative. Its difference from $0.3157$ reflects both the slack in the calculation and the change of observable.
+
+{\small\textbf{Numerical method.} The square is subdivided using symmetry. Bounds on $x_+=\max(x,0)$ and $b$ are rounded outwards on a grid with step $1/4096$. Contributions from $x\le0$ and intervals crossing the singularity are discarded. For $H^2$ only $[\max(0,-H)]^2$ is kept, using a lower series bound for the logarithm and downward rounding. The sums were repeated with arbitrary-precision integers. Both implementations share a logarithm table and the physical assumptions. External verification is pending.}
+\newpage
+\eyebrow{06\quad /\quad OPEN FOR SCIENTIFIC REVIEW}
+\section*{How to challenge these results}
+\textbf{Project author and coordinator.} Sergio Martín initiated the project and coordinates the public review. OpenAI's ChatGPT generated the research analysis, mathematical derivation, implementation, literature comparison, figures and text. ChatGPT also ran the computational checks. No independent review or scientific endorsement by a third party is claimed.
+
+\subsection*{What would change the conclusions?}
+\begingroup\small\ra{1.25}
+\begin{tabularx}{\linewidth}{@{}P{.24\linewidth}Y@{}}
+\toprule
+\textbf{Question} & \textbf{Evidence that would help resolve it}\\
+\midrule
+Prior work & A reference proving an equivalent inequality, including a change of normalization or a general result for a larger class of frequency windows. Please give the theorem or equation and the map between variables.\\
+Normalization & A derivation of the factors of two, tensor polarizations and two logarithmic Jacobians starting from \arx{1804.08577}{Kohri and Terada}, equations 6, 14 and 26.\\
+Global minimum & A pair $p,q$ at which the integrated response is below its bilinear interpolant, or a non-corner equality case. Give an error estimate and the integration method near resonance.\\
+Certificate & An independent check of the singular cells, the derivative signs at the corners, the directed rounding and the reflected partition. A separate implementation would be especially useful.\\
+Detector response & A measurement of window leakage for narrow features after the actual detector processing. Test whether a nonnegative bin-local response is a sufficiently accurate approximation.\\
+Inference & Signal injections covering a range of spectral shapes and amplitudes with updated masks, covariance, calibration and foregrounds. Check the coverage of the proposed statistic.\\
+Physical validity & Independent simulations of the two-peak family, including finite duration, damping and nonlinear corrections. Compare the same integration bands and amplitude conventions.\\
+\bottomrule
+\end{tabularx}\par\endgroup
+
+\subsection*{How to report a problem}
+Please open an \href{https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/issues}{issue on GitHub}. Identify the version, equation or file, the expected result and the discrepancy. For a numerical counterexample, include the inputs, software versions and a minimal script when possible. A report that narrows down a failure is useful even if the correction is not yet known.
+
+\note{\textbf{Scope of v0.1.0.} This release makes a proposed mathematical result available for scrutiny. The masked-bin calculation is an exploratory test. It provides neither a detection nor a validated exclusion by the LIGO, Virgo or KAGRA collaborations.}
+\end{document}
