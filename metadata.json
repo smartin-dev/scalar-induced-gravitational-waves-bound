@@ -1,0 +1,393 @@
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "name": "A sharp finite-band lower bound on scalar-induced gravitational waves",
+  "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound",
+  "version": "v0.1.0",
+  "dateCreated": "2026-12-16",
+  "inLanguage": "en",
+  "creativeWorkStatus": "Open for scientific review",
+  "author": {
+    "@type": "Person",
+    "@id": "https://github.com/smartin-dev",
+    "name": "Sergio Martín",
+    "url": "https://github.com/smartin-dev"
+  },
+  "creditText": "Sergio Martín is the project author and coordinator. OpenAI’s ChatGPT generated the research, mathematical development, code, figures, literature review and writing. Independent scientific verification is pending.",
+  "isBasedOn": {
+    "@type": "Dataset",
+    "name": "LVK O4a isotropic stochastic background search, Hanford–Livingston data",
+    "url": "https://dcc.ligo.org/LIGO-G2502630/public"
+  },
+  "hasPart": [
+    {
+      "@type": "CreativeWork",
+      "name": ".gitattributes",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/.gitattributes",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": ".github/ISSUE_TEMPLATE/scientific-review.md",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/.github/ISSUE_TEMPLATE/scientific-review.md",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": ".gitignore",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/.gitignore",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "AUTHORS.md",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/AUTHORS.md",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "CHANGELOG.md",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/CHANGELOG.md",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "CITATION.cff",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/CITATION.cff",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "README.md",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/README.md",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "REVIEW.md",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/REVIEW.md",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "SHA256SUMS",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/SHA256SUMS",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "experiment/README.md",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/README.md",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "experiment/SIGW_observational_review.pdf",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/SIGW_observational_review.pdf",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "experiment/audit.py",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/audit.py",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "experiment/audit.txt",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/audit.txt",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "experiment/diagnostic.pdf",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/diagnostic.pdf",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "Dataset",
+      "name": "experiment/excluded.csv",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/excluded.csv",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "Dataset",
+      "name": "experiment/grouped.csv",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/grouped.csv",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "experiment/masked.py",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/masked.py",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "experiment/offline.py",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/offline.py",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "experiment/offline.txt",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/offline.txt",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "experiment/plot.py",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/plot.py",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "experiment/regroup.py",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/regroup.py",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "experiment/results.txt",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/results.txt",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "experiment/review.tex",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/experiment/review.tex",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "metadata.json",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/metadata.json",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "paper/README.md",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/README.md",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "paper/SHA256SUMS",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/SHA256SUMS",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "paper/SIGW_octave_bound.pdf",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/SIGW_octave_bound.pdf",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "Dataset",
+      "name": "paper/boxes.csv",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/boxes.csv",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "paper/certificate.py",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/certificate.py",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "paper/certificate.txt",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/certificate.txt",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "paper/crosscheck.py",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/crosscheck.py",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "paper/crosscheck.txt",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/crosscheck.txt",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "paper/figures/kernel.pdf",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/figures/kernel.pdf",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "DigitalDocument",
+      "name": "paper/figures/spectra.pdf",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/figures/spectra.pdf",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "paper/figures.py",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/figures.py",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "paper/main.tex",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/main.tex",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "paper/requirements.txt",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/paper/requirements.txt",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "review/README.md",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/review/README.md",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "Dataset",
+      "name": "review/references.csv",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/review/references.csv",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "Dataset",
+      "name": "review/search_hits.csv",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/review/search_hits.csv",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    },
+    {
+      "@type": "Dataset",
+      "name": "review/search_queries.csv",
+      "url": "https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/blob/v0.1.0/review/search_queries.csv",
+      "author": {
+        "@id": "https://github.com/smartin-dev"
+      },
+      "version": "v0.1.0"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.aux
+*.out
+*.log
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+paper/reproduced.csv
+paper/reproduced.txt
+paper/direct.txt
+paper/main.pdf
+experiment/review.pdf
+experiment/C_O4a_HL.txt
