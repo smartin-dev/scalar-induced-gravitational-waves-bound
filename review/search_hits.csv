@@ -1,0 +1,379 @@
+query_id,channel,arxiv_id,domain
+1,Web,,eprints.whiterose.ac.uk
+1,Web,,iris.uniroma1.it
+1,Web,,borowiecki.dev
+1,Web,,link.springer.com
+2,Web,,www.mdpi.com
+1,Web,,www.uv.es
+2,Web,,journals.aps.org
+1,Web,,pith.science
+2,Web,,journals.aps.org
+1,Web,,access.archive-ouverte.unige.ch
+3,arXiv full text,2308.05632,arxiv.org
+4,arXiv full text,2611.00873,arxiv.org
+3,arXiv full text,1903.11843,arxiv.org
+3,arXiv full text,2612.17280,arxiv.org
+3,arXiv full text,2505.22534,arxiv.org
+3,arXiv full text,2501.11320,arxiv.org
+3,arXiv full text,2302.07901,arxiv.org
+4,arXiv full text,2603.05191,arxiv.org
+4,arXiv full text,2502.04445,arxiv.org
+3,arXiv full text,2611.00873,arxiv.org
+5,Web,,iopscience.iop.org
+5,Web,,journals.aps.org
+5,Web,2307.03095,arxiv.org
+5,Web,2612.16093,arxiv.org
+5,Web,,iopscience.iop.org
+5,Web,,myresearchspace.uws.ac.uk
+5,Web,,journals.aps.org
+5,Web,,link.springer.com
+5,Web,,borowiecki.dev
+5,Web,,cds.cern.ch
+6,arXiv full text,2611.00873,arxiv.org
+6,arXiv full text,2601.20958,arxiv.org
+6,arXiv full text,2504.17602,arxiv.org
+6,arXiv full text,2611.00873,arxiv.org
+6,arXiv full text,2504.17602,arxiv.org
+6,arXiv full text,2201.07390,arxiv.org
+6,arXiv full text,2604.25726,arxiv.org
+6,arXiv full text,2601.20958,arxiv.org
+6,arXiv full text,2404.06151,arxiv.org
+6,arXiv full text,,
+6,arXiv full text,2604.03628,arxiv.org
+6,arXiv full text,2203.00693,arxiv.org
+6,arXiv full text,1410.4590,arxiv.org
+6,arXiv full text,2612.17280,arxiv.org
+6,arXiv full text,2507.07836,arxiv.org
+7,arXiv full text,2611.00873,arxiv.org
+7,arXiv full text,2611.00873,arxiv.org
+7,arXiv full text,2611.00873,arxiv.org
+7,arXiv full text,2611.00873,arxiv.org
+7,arXiv full text,2008.03289,arxiv.org
+7,arXiv full text,0911.0611,arxiv.org
+7,arXiv full text,2611.00873,arxiv.org
+7,arXiv full text,2008.03289,arxiv.org
+7,arXiv full text,2009.05514,arxiv.org
+7,arXiv full text,2602.12252,arxiv.org
+7,arXiv full text,2607.08738,arxiv.org
+7,arXiv full text,2611.00873,arxiv.org
+7,arXiv full text,2611.00873,arxiv.org
+7,arXiv full text,2409.07976,arxiv.org
+7,arXiv full text,2409.06365,arxiv.org
+8,arXiv full text,2210.03476,arxiv.org
+8,arXiv full text,1506.05228,arxiv.org
+8,arXiv full text,1605.04482,arxiv.org
+8,arXiv full text,2511.19590,arxiv.org
+8,arXiv full text,2210.03476,arxiv.org
+8,arXiv full text,2409.15572,arxiv.org
+8,arXiv full text,1502.00302,arxiv.org
+8,arXiv full text,1506.05228,arxiv.org
+8,arXiv full text,1610.02743,arxiv.org
+8,arXiv full text,2010.05071,arxiv.org
+8,arXiv full text,2307.15123,arxiv.org
+8,arXiv full text,2408.10166,arxiv.org
+8,arXiv full text,2409.15572,arxiv.org
+8,arXiv full text,2601.11360,arxiv.org
+8,arXiv full text,2609.01193,arxiv.org
+9,arXiv full text,2406.05034,arxiv.org
+9,arXiv full text,2406.05034,arxiv.org
+9,arXiv full text,2610.08045,arxiv.org
+9,arXiv full text,2503.03101,arxiv.org
+9,arXiv full text,2505.15084,arxiv.org
+9,arXiv full text,2012.08151,arxiv.org
+9,arXiv full text,2606.24111,arxiv.org
+9,arXiv full text,2205.07810,arxiv.org
+9,arXiv full text,2507.07836,arxiv.org
+9,arXiv full text,2602.16292,arxiv.org
+9,arXiv full text,2211.08431,arxiv.org
+9,arXiv full text,2209.13891,arxiv.org
+9,arXiv full text,1606.00458,arxiv.org
+9,arXiv full text,2007.10686,arxiv.org
+9,arXiv full text,2311.14513,arxiv.org
+10,Web,,link.springer.com
+11,Web,,arxiv.gg
+10,Web,,journals.aps.org
+10,Web,,arxiv.cnoctave.top
+11,Web,,pith.science
+11,Web,,link.springer.com
+10,Web,2607.10607,arxiv.org
+10,Web,,journals.aps.org
+10,Web,,journals.aps.org
+10,Web,,doi.org
+12,Web,2612.13329,arxiv.org
+12,Web,,arxiv.org
+12,Web,,www.mdpi.com
+12,Web,,pith.science
+12,Web,,arxiv.cnoctave.top
+12,Web,,inspirehep.net
+12,Web,2612.13345,arxiv.org
+13,Web,,iopscience.iop.org
+12,Web,,blackhole.org
+13,Web,,academic.oup.com
+14,Web,2611.00873,arxiv.org
+14,Web,,arxiv-troller.com
+15,Web,,myresearchspace.uws.ac.uk
+14,Web,,arxiv.cnoctave.top
+15,Web,2308.05632,arxiv.org
+14,Web,,arxiv.cnoctave.top
+14,Web,,borowiecki.dev
+14,Web,,kurate.org
+14,Web,,arxiv-troller.com
+14,Web,,arxiv.cnoctave.top
+16,Web,2510.26848,arxiv.org
+17,Web,2608.07312,arxiv.org
+17,Web,2507.12374,arxiv.org
+16,Web,2609.12867,arxiv.org
+17,Web,,arxiv.org
+17,Web,,arxiv.org
+16,Web,,arxiv.org
+16,Web,,arxiv.org
+16,Web,,arxiv.org
+16,Web,,arxiv.org
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+18,Web,,inspirehep.net
+19,Web,,pbh.ivliev.org
+19,Web,,pith.science
+19,Web,,pith.science
+20,Web,,betterastroph.org
+20,Web,,betterastroph.org
+21,Web,,scirate.com
+20,Web,,arxiv.cnoctave.top
+19,Web,,pith.science
+19,Web,,pith.science
+19,Web,,pith.science
+21,Web,,arxiv.cnoctave.top
+21,Web,,zga-arxiv.unionpdf.com
+22,Web,2612.17525,arxiv.org
+22,Web,2605.27231,arxiv.org
+23,Web,,arxiv.org
+22,Web,,arxiv.org
+23,Web,,arxiv.org
+23,Web,,arxiv.org
+23,Web,,arxiv.org
+23,Web,,arxiv.org
+23,Web,2611.06329,arxiv.org
+22,Web,2308.07155,arxiv.org
+23,Web,,arxiv.org
+23,Web,1612.06264,arxiv.org
+24,arXiv full text,2404.06547,arxiv.org
+24,arXiv full text,2501.11320,arxiv.org
+24,arXiv full text,2501.11320,arxiv.org
+24,arXiv full text,2501.11320,arxiv.org
+24,arXiv full text,2308.05632,arxiv.org
+24,arXiv full text,2501.11320,arxiv.org
+24,arXiv full text,2409.07976,arxiv.org
+24,arXiv full text,2501.11320,arxiv.org
+24,arXiv full text,2308.05632,arxiv.org
+24,arXiv full text,2509.18694,arxiv.org
+24,arXiv full text,2009.10424,arxiv.org
+24,arXiv full text,2107.06910,arxiv.org
+25,arXiv full text,2401.04388,arxiv.org
+25,arXiv full text,2506.12126,arxiv.org
+25,arXiv full text,2402.16152,arxiv.org
+25,arXiv full text,2407.04356,arxiv.org
+25,arXiv full text,2503.18207,arxiv.org
+25,arXiv full text,2312.13378,arxiv.org
+25,arXiv full text,2609.16194,arxiv.org
+25,arXiv full text,2309.06676,arxiv.org
+25,arXiv full text,2403.00660,arxiv.org
+25,arXiv full text,2611.00873,arxiv.org
+25,arXiv full text,2501.17226,arxiv.org
+25,arXiv full text,2605.15197,arxiv.org
+26,arXiv full text,2507.07836,arxiv.org
+26,arXiv full text,2404.06547,arxiv.org
+26,arXiv full text,2505.22534,arxiv.org
+26,arXiv full text,1812.00674,arxiv.org
+26,arXiv full text,2302.07901,arxiv.org
+26,arXiv full text,2404.06547,arxiv.org
+26,arXiv full text,2501.11320,arxiv.org
+26,arXiv full text,2507.07836,arxiv.org
+26,arXiv full text,2008.03289,arxiv.org
+26,arXiv full text,2110.01482,arxiv.org
+26,arXiv full text,2611.00873,arxiv.org
+26,arXiv full text,2302.07901,arxiv.org
+27,arXiv full text,2210.03641,arxiv.org
+27,arXiv full text,2008.03289,arxiv.org
+27,arXiv full text,2611.00873,arxiv.org
+27,arXiv full text,2302.07901,arxiv.org
+27,arXiv full text,1811.11158,arxiv.org
+27,arXiv full text,2210.03641,arxiv.org
+27,arXiv full text,2302.07901,arxiv.org
+27,arXiv full text,2603.05191,arxiv.org
+27,arXiv full text,2404.06151,arxiv.org
+27,arXiv full text,2611.00873,arxiv.org
+27,arXiv full text,2402.18965,arxiv.org
+27,arXiv full text,1612.05279,arxiv.org
+28,arXiv full text,2406.19950,arxiv.org
+28,arXiv full text,2311.14513,arxiv.org
+28,arXiv full text,2406.05034,arxiv.org
+28,arXiv full text,2209.13891,arxiv.org
+28,arXiv full text,2110.09480,arxiv.org
+28,arXiv full text,1901.10152,arxiv.org
+28,arXiv full text,2607.10730,arxiv.org
+28,arXiv full text,1901.10152,arxiv.org
+28,arXiv full text,2109.01398,arxiv.org
+28,arXiv full text,2608.24883,arxiv.org
+28,arXiv full text,2307.00330,arxiv.org
+28,arXiv full text,2211.08431,arxiv.org
+29,arXiv full text,2107.11660,arxiv.org
+29,arXiv full text,2005.05693,arxiv.org
+29,arXiv full text,2009.05514,arxiv.org
+29,arXiv full text,2009.05514,arxiv.org
+29,arXiv full text,2009.05514,arxiv.org
+29,arXiv full text,,
+29,arXiv full text,2009.05514,arxiv.org
+29,arXiv full text,,
+29,arXiv full text,2311.05423,arxiv.org
+29,arXiv full text,2107.11660,arxiv.org
+29,arXiv full text,2009.05514,arxiv.org
+29,arXiv full text,2009.05514,arxiv.org
+30,arXiv full text,2109.01398,arxiv.org
+30,arXiv full text,2406.19950,arxiv.org
+30,arXiv full text,2507.07836,arxiv.org
+30,arXiv full text,2402.18965,arxiv.org
+30,arXiv full text,2112.10163,arxiv.org
+30,arXiv full text,2502.20137,arxiv.org
+30,arXiv full text,2112.10163,arxiv.org
+30,arXiv full text,2112.10163,arxiv.org
+30,arXiv full text,2406.19950,arxiv.org
+30,arXiv full text,1912.05583,arxiv.org
+30,arXiv full text,2610.23808,arxiv.org
+30,arXiv full text,2609.07043,arxiv.org
+31,arXiv full text,2505.22534,arxiv.org
+31,arXiv full text,2308.05632,arxiv.org
+31,arXiv full text,2501.11320,arxiv.org
+31,arXiv full text,2310.17199,arxiv.org
+31,arXiv full text,2501.11320,arxiv.org
+31,arXiv full text,2501.11320,arxiv.org
+31,arXiv full text,2602.24061,arxiv.org
+31,arXiv full text,2501.11320,arxiv.org
+31,arXiv full text,2502.20137,arxiv.org
+31,arXiv full text,2505.22534,arxiv.org
+31,arXiv full text,2311.12111,arxiv.org
+31,arXiv full text,2501.11320,arxiv.org
+32,Web,2308.05632,arxiv.org
+32,Web,,borowiecki.dev
+32,Web,,pith.science
+32,Web,,sigway.readthedocs.io
+33,Web,,pith.science
+32,Web,,ouci.dntb.gov.ua
+33,Web,,journals.aps.org
+32,Web,,link.springer.com
+34,Web,,csnsdoc.ihep.ac.cn
+34,Web,,betterastroph.org
+34,Web,,link.springer.com
+34,Web,,arxiv.org
+34,Web,2507.09552,arxiv.org
+34,Web,,cpc.ihep.ac.cn
+34,Web,,www.tempodimare.com
+34,Web,,link.springer.com
+35,Web,,zga-arxiv.unionpdf.com
+36,Web,,blackhole.org
+36,Web,,iopscience.iop.org
+36,Web,,academic.oup.com
+36,Web,,www.mdpi.com
+35,Web,,scirate.com
+36,Web,,astro-arxiv-sanity.com
+36,Web,,www.astro-arxiv-sanity.com
+37,Web,2501.11320,arxiv.org
+37,Web,,arxiv.org
+38,Web,,arxiv.org
+38,Web,,arxiv.org
+38,Web,,arxiv.org
+38,Web,,arxiv.org
+38,Web,,arxiv.org
+38,Web,,arxiv.org
+39,Web,2612.13329,arxiv.org
+40,Web,2607.10730,arxiv.org
+39,Web,2612.13345,arxiv.org
+39,Web,,arxiv.itsnick.co
+39,Web,,arxiv.itsnick.co
+40,Web,,www.researchgate.net
+39,Web,,borowiecki.dev
+40,Web,,pith.science
+41,arXiv full text,2501.11320,arxiv.org
+41,arXiv full text,2605.21477,arxiv.org
+41,arXiv full text,2601.11360,arxiv.org
+41,arXiv full text,2601.11360,arxiv.org
+41,arXiv full text,2606.31430,arxiv.org
+41,arXiv full text,1203.4663,arxiv.org
+41,arXiv full text,2602.12252,arxiv.org
+41,arXiv full text,2008.03289,arxiv.org
+41,arXiv full text,2504.17602,arxiv.org
+41,arXiv full text,2504.17602,arxiv.org
+42,arXiv full text,2307.02067,arxiv.org
+42,arXiv full text,2204.09237,arxiv.org
+43,arXiv full text,2402.18965,arxiv.org
+43,arXiv full text,2609.07043,arxiv.org
+43,arXiv full text,2309.15069,arxiv.org
+43,arXiv full text,2610.27082,arxiv.org
+43,arXiv full text,2501.11320,arxiv.org
+43,arXiv full text,2402.18965,arxiv.org
+43,arXiv full text,2410.11948,arxiv.org
+43,arXiv full text,2302.07901,arxiv.org
+43,arXiv full text,2210.03476,arxiv.org
+43,arXiv full text,2606.31430,arxiv.org
+43,arXiv full text,2306.14856,arxiv.org
+43,arXiv full text,2512.04548,arxiv.org
+44,arXiv full text,2605.21477,arxiv.org
+44,arXiv full text,2507.07836,arxiv.org
+44,arXiv full text,2402.17388,arxiv.org
+44,arXiv full text,2607.08738,arxiv.org
+44,arXiv full text,2402.18965,arxiv.org
+44,arXiv full text,2404.06547,arxiv.org
+44,arXiv full text,2311.14513,arxiv.org
+44,arXiv full text,2111.14190,arxiv.org
+44,arXiv full text,0912.5317,arxiv.org
+44,arXiv full text,2503.13670,arxiv.org
+44,arXiv full text,2401.04388,arxiv.org
+44,arXiv full text,2605.27231,arxiv.org
+45,Web,,inspirehep.net
+45,Web,,inspirehep.net
+45,Web,,inspirehep.net
+45,Web,,inspirehep.net
+45,Web,,inspirehep.net
+45,Web,,inspirehep.net
+45,Web,,inspirehep.net
+45,Web,,inspirehep.net
+45,Web,,inspirehep.net
+45,Web,,inspirehep.net
+46,Web,,borowiecki.dev
+46,Web,,pith.science
+46,Web,,rt.cindy.cat
+46,Web,,borowiecki.dev
+46,Web,,journals.aps.org
+46,Web,,arxiv.org
+46,Web,,zga-arxiv.unionpdf.com
+46,Web,,zga-arxiv.unionpdf.com
+46,Web,,www.researchgate.net
+46,Web,,www.academia.edu
+47,Web,,pith.science
+48,Web,,betterastroph.org
+48,Web,,quantsim.ai
+47,Web,,pith.science
+48,Web,,link.springer.com
+48,Web,,link.springer.com
+47,Web,,pith.science
+47,Web,,pith.science
+48,Web,,anaschurmann.com
+48,Web,,scirate.com
+49,Web,,myresearchspace.uws.ac.uk
+49,Web,2403.06962,arxiv.org
+49,Web,,journals.aps.org
+49,Web,2307.03095,arxiv.org
+49,Web,2302.07901,arxiv.org
+49,Web,2107.11660,arxiv.org
+49,Web,,sex8x8.com
+49,Web,,arxiv.gg
+49,Web,,www.sciencedirect.com
+49,Web,,pith.science
