@@ -1,0 +1,14 @@
+Number of x cells: 56066
+Upper bound for |J| and lower bound for -J in mixed corners:
+2.458394417307253 0.6051487154229918
+Enclosures of a,h,d, decimal output only:
+0.4059773179507675 0.4061762149092836
+0.2305820387180282 0.2307072461349188
+0.39602794830568433 0.39627196959691907
+Enclosure of minimum (conditional on analytical proof):
+0.31571972882663946 0.3158937598215341
+Lower bound on diagonal for 1 <= p <= 127/64: 0.4059773179507675
+Upper triangle incl. diagonal, strict boxes, corner boxes, maximum depth:
+89 86 3 9
+Smallest strict box margin: 8.014252261912218e-05
+All rational checks passed.

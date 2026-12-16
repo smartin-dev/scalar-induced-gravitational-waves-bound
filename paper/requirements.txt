@@ -1,0 +1,7 @@
+# Project author and coordinator: Sergio Martín. OpenAI ChatGPT generated the code for v0.1.0.
+# Optional direct quadrature
+mpmath==1.3.0
+# Optional plotting (tested on Python 3.12)
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8

@@ -1,0 +1,281 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm,top=25mm,bottom=25.5mm,headheight=15pt,headsep=7mm,footskip=12mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,mathpazo}
+\usepackage{amsmath,amssymb,amsthm,mathtools,microtype,graphicx,booktabs,xcolor}
+\usepackage{fancyhdr,titlesec,caption}
+\definecolor{ink}{HTML}{15334A}
+\definecolor{sea}{HTML}{00695F}
+\definecolor{mid}{HTML}{465E70}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,
+ pdftitle={A sharp finite-band lower bound on scalar-induced gravitational waves},
+ pdfauthor={Sergio Martín},pdfsubject={Project author and coordinator: Sergio Martín. Research, mathematical development, code and writing generated with OpenAI ChatGPT. Open for scientific review. v0.1.0},pdfkeywords={scalar-induced gravitational waves, open for scientific review, primordial curvature, v0.1.0},pdfcreator={Sergio Martín, project coordinator, with OpenAI ChatGPT}]{hyperref}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\setlength{\abovedisplayskip}{8pt plus 1pt minus 1pt}
+\setlength{\belowdisplayskip}{8pt plus 1pt minus 1pt}
+\captionsetup{hypcap=false,font=small,labelfont={bf,sf,color=sea},labelsep=period,skip=6pt}
+\setlength{\emergencystretch}{1.4em}
+\titleformat{\section}{\large\bfseries\color{ink}}{\thesection}{.65em}{}
+\titleformat{\subsection}{\normalsize\bfseries\color{ink}}{\thesubsection}{.65em}{}
+\titlespacing*{\section}{0pt}{11pt}{6pt}
+\titlespacing*{\subsection}{0pt}{8pt}{3pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{mid}SCALAR-INDUCED GRAVITATIONAL WAVES}
+\fancyhead[R]{\footnotesize\sffamily\color{sea}RESEARCH DRAFT\quad /\quad 16 DECEMBER 2026}
+\renewcommand{\headrulewidth}{0.35pt}
+\fancyfoot[L]{\footnotesize\sffamily\color{mid}v0.1.0\quad /\quad Open for scientific review}
+\fancyfoot[R]{\footnotesize\sffamily\color{ink}\thepage}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Pow}{\mathcal P_{\zeta}}
+\newcommand{\GW}{\Omega_{\mathrm{GW}}}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\e}{\varepsilon}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\subhead}[1]{\par\medskip\noindent\textbf{\color{ink}#1.}\enspace}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\raggedbottom
+\begin{document}
+\vspace*{3pt}
+\noindent{\fontsize{24}{28}\selectfont\bfseries\color{ink}A sharp finite-band lower bound on\\[1pt]scalar-induced gravitational waves\par}
+\vspace{6pt}
+\noindent{\large\itshape\color{mid}One octave of primordial curvature power during radiation domination\par}
+\vspace{8pt}
+\noindent{\sffamily\color{ink}\textbf{Sergio Martín}\quad\small Project author and coordinator\par}
+{\noindent\small\color{mid}Research, mathematics, code and text generated with OpenAI's ChatGPT.\par}
+\vspace{9pt}
+\noindent{\sffamily\bfseries\small\color{sea}ABSTRACT}\par
+\vspace{2pt}
+\noindent
+How little gravitational-wave energy can a fixed amount of small-scale curvature power produce within a finite observing band? We consider Gaussian adiabatic perturbations in an ideal radiation fluid and the late-time, oscillation-averaged second-order kernel. Let $A$ be the scalar power integrated over $[P,2P]$ with logarithmic measure. We minimize the induced energy fraction $E$ integrated over $[P,4P/\sqrt{3}]$ without fixing a spectral template. A change of variables reduces the problem to a quadratic functional of a probability measure. We give a computer-assisted proof that the integrated pair kernel lies above its bilinear interpolant from the four corners, with equality only at those corners. The unique minimizing probability measure places approximately $48.545\%$ and $51.455\%$ of its mass at the two endpoints. The sharp coefficient in $E\ge C_* A^2$ satisfies $0.3157<C_*<0.3159$, with numerical value $0.31579875$. Smooth spectra approach the same infimum. The minimum is about $20.3\%$ below the best single-line value. We provide the rational certificate and separate numerical checks, and specify the observational input needed to turn the inequality into a constraint on primordial power.
+\section{Introduction}
+Scalar fluctuations source tensor perturbations at second order. For Gaussian initial conditions during radiation domination, pairs of scalar modes contribute to the mean gravitational-wave energy through a nonnegative convolution \cite{KT,Dom}. A sharp scalar line can produce both a zero and a resonance in the tensor spectrum. A bound at a single frequency can therefore depend strongly on the assumed spectral shape. An integrated band retains information even when the response has isolated zeros.
+
+Several approaches address this dependence. Analytic studies have treated multiple peaks \cite{Cai} and peaks of finite width \cite{Pi}. A search in LIGO--Virgo data parametrized the scalar enhancement by a lognormal profile \cite{Romero}. Forecasts for LISA have compared binned reconstructions, templates and explicit inflationary models \cite{LISA}. Here the unknown is an entire nonnegative distribution of scalar power within a prescribed octave. The aim is a worst-case lower bound that holds for this whole class.
+
+The choice of output band is deliberate. For scalar wavenumbers $p_{\rm s},q_{\rm s}\in[P,2P]$, the acoustic resonance occurs at $(p_{\rm s}+q_{\rm s})/\sqrt 3$ when it is kinematically allowed \cite{KT,Cai}. Our upper edge includes the largest of these resonant wavenumbers. The lower edge makes it possible to retain a common interval of response for every pair. Changing either edge changes the optimization problem.
+
+\subhead{Scope}The sharpness statement applies to this kernel and these two bands. All energies refer to radiation domination. We make no inference from detector data.
+\newpage
+\section{The band-integrated pair kernel}\label{sec:kernel}
+\subsection{Conventions and observable}
+Assume general relativity on a spatially flat background, a perfect radiation fluid with $c_s^2=1/3$, and statistically homogeneous, isotropic, jointly Gaussian adiabatic curvature perturbations. We use $c=1$ and the scalar convention
+\begin{equation}
+ \langle\zeta_{\boldsymbol k}\zeta_{\boldsymbol k'}\rangle
+ =(2\pi)^3\delta^{(3)}(\boldsymbol k+\boldsymbol k')\frac{2\pi^2}{k^3}\Pow(k).
+\end{equation}
+Here $\GW$ is the induced energy per logarithmic wavenumber divided by the total background density, averaged over oscillations in the late subhorizon radiation-era limit. For $P>0$ define
+\begin{equation}\label{bands}
+ A=\int_P^{2P}\Pow(k)\dd\ln k,\qquad
+ E=\int_P^{4P/\sqrt 3}\GW(k)\dd\ln k,\qquad 0<A<\infty.
+\end{equation}
+Following Eqs.~(6), (14) and (26) of Kohri and Terada \cite{KT}, write $z=u^2+v^2-3$,
+\begin{align}
+ T(u,v)&=\frac{4v^2-(1+v^2-u^2)^2}{4uv},&
+ \ell(u,v)&=\ln\left|\frac{3-(u+v)^2}{3-(u-v)^2}\right|,\\
+ \GW(k)&=\int_0^\infty\!\dd v\int_{|1-v|}^{1+v}\!\dd u\,
+ \mathcal R(u,v)\Pow(ku)\Pow(kv),\label{old}\\
+ \mathcal R(u,v)&=\frac{T^2}{12}\left(\frac{3z}{4u^3v^3}\right)^2
+ \left[(-4uv+z\ell)^2+\pi^2 z^2\ind_{u+v>\sqrt 3}\right].\label{resp}
+\end{align}
+The logarithm at resonance is understood under integration. Since $\mathcal R\ge0$, restricting both inputs to the octave produces $E_{\rm in}\le E$. It suffices to minimize $E_{\rm in}$, since setting the exterior power to zero realizes equality.
+\subsection{Changing the order of integration}
+Set $s=k/P$, $p=su$, $q=sv$, and $\dd\nu(p)=\Pow(Pp)\dd\ln p/A$ on $[1,2]$. At fixed $s$, $\dd u\dd v=uv\dd\ln p\dd\ln q$. Tonelli's theorem permits integration over $s$ first. For fixed $p,q$, define
+\begin{equation}\label{transform}
+ b=\frac{p^2+q^2}{2pq},\qquad x=\frac{3s^2-p^2-q^2}{2pq},\qquad
+ \dd\ln s=\frac{\dd x}{2(x+b)}.
+\end{equation}
+Then $z=-2uvx$, $2uv(x+b)=3$, $T=G(x,b)$ and $\ell=\ln|(1-x)/(1+x)|$. Combining all Jacobians gives
+\begin{align}
+ G(x,b)&=\frac{9-(x-2b)^2}{6(x+b)},&
+ H(x)&=2+x\ln\left|\frac{1-x}{1+x}\right|,\label{GH}\\
+ W(x)&=\frac{x^2}{4}\left[H(x)^2+\pi^2 x^2\ind_{x<1}\right],&
+ K(p,q)&=\int_{L}^{U}G(x,b)^2 W(x)\dd x.\label{kw}
+\end{align}
+In particular $uv\mathcal R\dd\ln s=G^2 W\dd x$. The triangle condition $|p-q|\le s\le p+q$ and the tensor band give $[L,U]$ as the intersection
+\begin{equation}\label{range}
+ [2b-3,2b+3]\ \cap\
+ \left[\frac{3-p^2-q^2}{2pq},\frac{16-p^2-q^2}{2pq}\right].
+\end{equation}
+Throughout the square $|p-q|\le1$, so $L=(3-p^2-q^2)/(2pq)$. We obtain
+\begin{equation}\label{E}
+ \frac{E}{A^2}\ge\frac{E_{\rm in}}{A^2}=\mathcal E(\nu)
+ :=\int_{[1,2]^2}K(p,q)\dd\nu(p)\dd\nu(q).
+\end{equation}
+\newpage
+\section{Extremal spectra}\label{sec:ext}
+On the domain in Eq.~\eqref{range}, $1\le b\le5/4$, $-5/8\le x\le11/2$, and $0\le G\le1$. The last bound follows from $G=T=(a_+-1)(1-a_-)/(a_+-a_-)$ with $a_\pm=(u\pm v)^2$, $a_+\ge1$ and $a_-\le1$. The integrable envelope $W$ has at most a squared logarithm at $x=1$. Dominated convergence gives continuity of $K$. Equation~\eqref{E} therefore extends continuously to probability measures, including atoms defined as weak limits of narrow peaks.
+\begin{theorem}\label{thm}
+Let $a=K(1,1)$, $h=K(1,2)$, $d=K(2,2)$ and $D=a+d-2h$. The sharp bound in Eq.~\eqref{bands} is $E\ge C_* A^2$, where
+\begin{equation}\label{opt}
+ C_*=\frac{ad-h^2}{D},\qquad
+ \nu_*=w_*\delta_1+(1-w_*)\delta_2,\qquad
+ w_*=\frac{d-h}{D}.
+\end{equation}
+The measure $\nu_*$ uniquely minimizes the in-band functional. Smooth nonnegative densities have the same infimum, which they do not attain. The certificate gives $0.3157<C_*<0.3159$.
+\end{theorem}
+The proof uses the following kernel comparison. Its strict form fixes the support of the minimizer.
+\begin{lemma}\label{interp}
+For every $(p,q)\in[1,2]^2$, $K(p,q)\ge B(p,q)$, where
+\begin{equation}\label{bilinear}
+ B=a(2-p)(2-q)+h\big[(p-1)(2-q)+(2-p)(q-1)\big]+d(p-1)(q-1).
+\end{equation}
+Equality holds precisely at the four corners.
+\end{lemma}
+\begin{proof}[Proof of Theorem~\ref{thm} given Lemma~\ref{interp}]
+Set $w=\int(2-p)\dd\nu(p)$. Integrating Eq.~\eqref{bilinear} against the product law yields
+\begin{equation}\label{quad}
+ \mathcal E(\nu)\ge Q(w)=aw^2+2hw(1-w)+d(1-w)^2=C_*+D(w-w_*)^2.
+\end{equation}
+The bounds in Table~\ref{tab:values} give $h<\min(a,d)$, hence $D>0$ and $0<w_*<1$. Equality in the kernel step requires $\nu((1,2))=0$. The endpoint law with weight $w_*$ attains both equalities. Smooth peaks approaching each endpoint from inside the octave establish sharpness for densities by continuity.
+\end{proof}
+\begin{center}
+\includegraphics[width=.94\linewidth]{figures/spectra.pdf}
+\captionof{figure}{A single scalar line samples $K(p,p)$. Splitting the power between the endpoints gives $Q(w)$, whose minimum lies below both endpoint values. The two panels have different vertical scales. The last part of Section~\ref{sec:corners} verifies the single-line minimum.}\label{fig:line}
+\end{center}
+\newpage
+\section{Proof of the kernel comparison}\label{sec:cover}
+The bilinear interpolant matches $K$ at all four corners by construction. A strictly positive uniform margin on the entire square is therefore impossible. We treat four corner squares of side $\e=1/64$ by derivative estimates in Section~\ref{sec:corners}. On the remainder we verify a finite list of strict lower bounds on rectangles. Appendix~\ref{app} gives the rounding and integration rules.
+\subsection{Bounds on rectangles}
+On $R=[p_0,p_1]\times[q_0,q_1]$ set
+\begin{equation}
+ r_- =\max(1,p_0/q_1,q_0/p_1),\qquad
+ r_+ =\max(p_1/q_0,q_1/p_0),\qquad b_\pm=\tfrac12(r_\pm+r_\pm^{-1}).
+\end{equation}
+These enclose $b$ since $r=\max(p/q,q/p)\ge1$. Write $f_j=(j-p^2-q^2)/(2pq)$. Both $f_3$ and $f_{16}$ are nonincreasing in each variable on the square, as $\partial_p f_j=(q^2-j-p^2)/(2p^2q)\le0$. Every pair in $R$ admits the common $x$ interval
+\begin{equation}
+ I_R=\big[\max\{f_3(p_0,q_0),2b_+-3\},\ \min\{f_{16}(p_1,q_1),2b_-+3\}\big].
+\end{equation}
+We keep only complete integration cells in $I_R$. Bounds on $G$ follow from
+\begin{equation}\label{partials}
+ G_{xx}=\frac{3(1-b^2)}{(x+b)^3},\qquad
+ G_b=-\frac23+\frac{3(x^2-1)}{2(x+b)^2},\qquad
+ G_{bb}=\frac{3(1-x^2)}{(x+b)^3}.
+\end{equation}
+Thus $G$ is concave in $x$. It decreases with $b$ for $|x|\le1$ and is concave in $b$ for $x\ge1$. The cell minimum is bounded below using only vertices of the cell times $[b_-,b_+]$. These vertices lie inside the triangle by construction. Multiplying the squared lower bound by a lower bound for $\int W$ and summing gives a lower bound for $K$ throughout $R$.
+\subsection{Finite comparison}
+Each coefficient of $a,h,d$ in $B$ is nonnegative. Replace them by their upper enclosures and maximize the resulting bilinear function at the rectangle vertices. If the lower bound on $K$ exceeds that maximum, accept the entire rectangle. Otherwise bisect both coordinates, except in the corner squares. Symmetry gives 86 strict rectangles and three corner squares on or above the diagonal. The deepest subdivision has depth nine. The smallest certified strict margin exceeds $8.0\times10^{-5}$.
+\begin{center}
+\includegraphics[width=.88\linewidth]{figures/kernel.pdf}
+\captionof{figure}{Integrated pair kernel and its gap above the corner interpolant. The white lines show the actual partition and its reflection. Orange points mark equality. Colours come from quadrature. The finite proof uses enclosures over cells, independently of the plotted samples.}\label{fig:kernel}
+\end{center}
+\newpage
+\section{Corner estimates and strictness}\label{sec:corners}
+Let $I_1=[1,65/64]$, $I_2=[127/64,2]$, $F=G^2W$ and $J=\int_L^U 2GG_b W\dd x$. Away from $(2,2)$ in these squares the resonance is strictly inside the interval. Its location in $x$ is fixed, so differentiation under the integral is justified by the integrable envelope for $2GG_b W$ below. We have
+\begin{equation}\label{leib}
+ K_p=b_p J+F(U,b)U_p-F(L,b)L_p,\qquad b_p=\frac{p^2-q^2}{2p^2 q}.
+\end{equation}
+Here $F(x,b)=G(x,b)^2 W(x)$. The upper boundary term is zero at the triangle edge. Since $B_p=(h-a)(2-q)+(d-h)(q-1)$, Table~\ref{tab:values} implies $|B_p|<0.18$, with $B_p<-0.16$ for $q\in I_1$ and $B_p>0.15$ for $q\in I_2$. We establish that the gap increases when moving away from either endpoint in each corner square.
+\subsection{Bounds used for the integral term}
+Equation~\eqref{partials} gives $|G_b|\le M(x)=2/3+(3/2)\max\{0,(1-x)/(1+x)\}$ for $-5/8\le x\le11/2$. For $x>1$ use $(3/2)(x-1)/(x+1)<4/3$. Thus
+\begin{equation}\label{absj}
+ |J|\le 2\int_{-5/8}^{11/2}M(x)W(x)\dd x < 3.
+\end{equation}
+On the mixed squares $1.23<b\le1.25$, $-0.51<L<-0.48$ and $2.69<U<2.8$. There $G_b<0$ throughout the integration range by Eq.~\eqref{partials}. On $[1/2,3/2]$, put $\beta(x)=5/4$ for $x\le1$ and $\beta(x)=1.23$ otherwise. Minimizing $G$ and $-G_b$ separately gives
+\begin{equation}\label{negj}
+ -J\ge 2\int_{1/2}^{3/2}G(x,5/4)[-G_b(x,\beta(x))]W(x)\dd x >0.55 .
+\end{equation}
+The two numerical inequalities use the rational sums in Appendix~\ref{app}.
+\subsection{Signs in the three distinct squares}
+\textbf{Lower pair.} On $I_1^2$, $|b_p|<0.017$ and $U=2b+3$. Since $L_p\le0$, Eq.~\eqref{leib} gives $K_p\ge-0.051>B_p$. The same holds with the variables exchanged.
+
+\textbf{Upper pair.} On $I_2^2$ away from $(2,2)$, $|b_p|<0.005$, $-L_p<0.2$ and $-0.625\le L<-0.6$. For $t=|L|$, $2t\le\ln[(1+t)/(1-t)]\le\ln(13/3)<1.5$. Hence $0<H(L)\le 2-2L^2$ and $W(L)<0.55$. Also $1<U<1.032$, $-U_p>0.9$, $G(U,b)>0.6$ and $H(U)<-2$ since $\ln((U+1)/(U-1))>4$. Therefore $W(U)>1$ and $K_p<0.015+0.11-0.9(0.6)^2<0<B_p$. The same estimate holds for $K_q$.
+
+\textbf{Mixed pair.} On $I_1\times I_2$, $-b_p>0.70$, $b_q>0.35$, $-U_p<4$ and $-L_q<1$. The endpoints obey $G(L,b)<0.09$ and $W(L)<0.45$. For $x>1$ the series for $\operatorname{arctanh}(1/x)$ gives $|H(x)|\le2/[3(x^2-1)]$, so $W(U)<0.022$. Consequently $K_p>0.70(0.55)-4(0.022)>0.18$ and $K_q<-0.35(0.55)+0.09^2(0.45)<-0.18$.
+
+These strict signs and continuity at the corners prove Lemma~\ref{interp} together with Section~\ref{sec:cover}. For single lines, the upper-pair signs also give decreasing $K(p,p)$ on $I_2$. The 63 intervals of width $1/64$ covering $[1,127/64]$ give $K(p,p)>0.405$ by the same lower sum with $b=1$. Thus the single-line minimum is $d$.
+\newpage
+\section{Results and use of the bound}\label{sec:use}
+\begin{center}
+\captionof{table}{Rational enclosures rounded outwards and separate quadrature estimates. The digits in the right column are numerical estimates. Only the interval column is used for formal comparisons.}\label{tab:values}
+\vspace{3pt}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lcr@{}}
+\toprule
+Quantity & Certified open interval & Direct quadrature\\
+\midrule
+$a=K(1,1)$ & $(0.40597,\ 0.40618)$ & 0.4060645567\\
+$h=K(1,2)$ & $(0.23058,\ 0.23071)$ & 0.2306377738\\
+$d=K(2,2)$ & $(0.39602,\ 0.39628)$ & 0.3961435894\\
+$C_*$ & $(0.3157,\ 0.3159)$ & 0.3157987497\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent
+The mixed response $h$ is much smaller than either diagonal corner response. Splitting the power creates mixed pairs with probability $2w(1-w)$, which approaches one half for comparable weights. The minimizing lower-end weight is $w_*\simeq0.48545025$. The energy falls by approximately $1-C_*/d=20.28\%$ relative to the least energetic single line. Both comparisons use the same scalar power and the same output band.
+
+\subsection{A conditional observational inequality}
+Suppose an analysis supplies an upper bound $U_E$ on the unweighted energy in Eq.~\eqref{bands} at the stated epoch that holds for the whole spectral class. It follows that
+\begin{equation}\label{inverse}
+ A\le \sqrt{U_E/C_*}\le\sqrt{U_E/0.3157}.
+\end{equation}
+For illustration only, $U_E=10^{-6}$ implies $A<1.780\times10^{-3}$. Restricting the scalar spectrum to one line would give $A\le\sqrt{U_E/d}$. Allowing arbitrary shapes increases this last ceiling by approximately $\sqrt{d/C_*}-1=12.0\%$. This comparison concerns the loss of information from relaxing a shape assumption.
+
+A sufficient extension to a known nonnegative response $R$ is immediate. Suppose $Y=\int R(k)\GW(k)\dd\ln k$ with $R(k)\ge r>0$ on the output band, including all transfer factors in $R$. Then $Y\ge r C_* A^2$. A zero in the response can make this argument vacuous. Template-dependent posterior limits and pointwise sensitivity curves do not supply a shape-uniform $U_E$ automatically. A detector application must treat the frequency weighting, statistical coverage, foregrounds and the evolution to the present epoch \cite{Romero,LISA,Dom}.
+
+\subsection{Several octaves}
+Let $A_j$ denote the scalar masses of finitely many disjoint octaves, assigning any shared boundary atom once. Let $E_{\cup}$ be the integral over the union of their output bands, with each output wavenumber counted once. Retaining only pairs within the same input octave gives
+\begin{equation}
+ E_{\cup}\ge C_*\sum_{j=1}^m A_j^2\ge\frac{C_*}{m}\left(\sum_{j=1}^m A_j\right)^2.
+\end{equation}
+Input pair sets are disjoint even if their output bands overlap. This extension is generally conservative. It gives no claim of optimality for a different input width or response window.
+\newpage
+\section{Limitations and conclusions}
+The result concerns an ensemble-averaged second-order calculation with a fixed radiation-era transfer kernel. Gaussianity supplies the nonnegative product measure in Eq.~\eqref{E}. A connected primordial four-point function adds contributions which the pairwise comparison does not control \cite{Adshead}. Other expansion histories, a time-dependent sound speed, anisotropic stresses or higher perturbative orders also require a new calculation. The mathematical minimization is homogeneous in $A$. Its physical use requires amplitudes for which the perturbative model is adequate.
+
+A scalar line at $2P$ places its acoustic resonance exactly at the upper edge of the tensor band. Our definition uses the late-time kernel integrated over frequency. A finite source duration, smoothing of the band edge or a different observational weight can change the optimal distribution. Realistic model families may also exclude arbitrarily narrow scalar peaks. The inequality still applies to subclasses governed by the same kernel, although their own sharp constant may be larger.
+
+Within the specified model the corner comparison fixes both the support and the relative weights of the minimizing spectrum. It gives an explicit limit on how far a single-line benchmark can overstate the minimum signal. A useful next test would replace the top-hat output window by a measured response and check whether an analogous comparison survives.
+
+\appendix
+\section{Details of the rational certificate}\label{app}
+All strict comparisons use integers and rational numbers. The proof script is \texttt{certificate.py}. Set $m=1024$, $n=26$, $S=m2^n$. The mesh consists of $1$ and all
+\begin{equation}
+ x=1\pm (m+i)2^j/S,\qquad 0\le i\le m,\quad 0\le j\le n+2,
+\end{equation}
+restricted to $[-5/8,11/2]$. It has 56\,066 cells, with boundaries at $0,1/2,1,3/2$. For each cell $[l,r]$ compute lower and upper bounds on $\int_l^r W$. The even function $H$ decreases on $(0,1)$ and increases on $(1,\infty)$. The latter sign follows from the power series for $\operatorname{arctanh}(1/x)$. Enclose the endpoint values, then use zero for the lower bound on $H^2$ if the range contains zero. For lower and upper bounds $m_H,M_H$ on $H^2$, use
+\begin{equation}\label{cell}
+ m_H\frac{r^3-l^3}{12}+\pi_-^2\ind_{r\le1}\frac{r^5-l^5}{20}
+ \quad\text{and}\quad
+ M_H\frac{r^3-l^3}{12}+\pi_+^2\ind_{r\le1}\frac{r^5-l^5}{20},
+\end{equation}
+where $\pi_-=3.14159$ and $\pi_+=3.14160$. At the two cells adjacent to $1$, the finite endpoint gives the lower bound on $|H|$ if its upper enclosure is negative. Otherwise use zero.
+
+For the upper tail bound write $t=|x-1|\le\eta=2^{-n}$. Then $W(x)\le[2+2\ln(3/t)]^2+4\pi_+^2$. With $a_0\ge 2+2(n+2)\ln2$, each of these cells contributes at most
+\begin{equation}\label{tail}
+ \eta\left(a_0^2+4a_0+8+4\pi_+^2\right).
+\end{equation}
+This integrates the logarithmic singularity using the first two moments of $\ln(\eta/t)$ under the uniform law on $(0,\eta)$, which are $1$ and $2$.
+\newpage
+\subsection{Rounding, corner values and derivative checks}
+Reduce every logarithm of $z\ge1$ by powers of two to $1\le y\le2$. Put $h_y=(y-1)/(y+1)$. The series enclosure is
+\begin{equation}
+ 0\le \ln y-2\sum_{j=0}^{13}\frac{h_y^{2j+1}}{2j+1}
+ \le \frac{2h_y^{29}}{29(1-h_y^2)}.
+\end{equation}
+Each term is rounded down at scale $10^{24}$ and the upper bound includes all 14 rounding units and an upward bound on the remainder. For $G$ and the cell integrals the scale is $10^{18}$. Products of nonnegative bounds and accumulated sums use integers of arbitrary precision. Conversion to floating point occurs only for display.
+
+For $a,h,d$ the exact integration intervals are $[1/2,5]$, $[-1/2,11/4]$ and $[-5/8,1]$, respectively. All endpoints are mesh nodes. For $b=1$, $G$ decreases with $x$. For $b=5/4$, its maximum occurs at the node $x=1$. Thus the respective cell maxima come from endpoints. Bounds for $C_*$ follow by minimizing Eq.~\eqref{quad} with the three lower coefficients and then the three upper coefficients, using the full internal precision.
+
+For Eq.~\eqref{absj} take $M$ at the left endpoint of each cell and the upper bound on its $W$ integral. The resulting sum is below $2.459$. For Eq.~\eqref{negj}, use the smaller endpoint value of $G(x,5/4)$, the right endpoint value of $-G_b$ for fixed $\beta$ and the lower weight. Indeed $\partial_x(-G_b)=-3(bx+1)/(x+b)^3<0$ there. The lower sum exceeds $0.605$. The code checks both integral estimates and all corner enclosures before comparing rectangles.
+
+\subsection{Reproducibility and disclosures}
+Run \texttt{python certificate.py -{}-csv boxes.csv} with Python 3.10 or later. Each row gives a box and either its rational slack or a pointer to the derivative argument. The script checks the total area after reflection. The separate \texttt{crosscheck.py} evaluates Eqs.~\eqref{old}--\eqref{resp} and \eqref{kw} at seven pairs with 52-digit arithmetic, splitting each integral at resonance. The maximum absolute discrepancy was below $10^{-40}$. These checks support the numerical estimates and are separate from the proof. The accompanying archive contains the scripts, outputs, figures and build instructions. No observational data were used.
+
+\smallskip\noindent\textit{Preparation.} Sergio Martín initiated and coordinates this project. OpenAI's ChatGPT generated the research analysis, derivation, software, numerical checks and manuscript. The same system ran the checks. Independent scientific review is pending. Please report errors, prior results and counterexamples in the \href{https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/issues}{project issue tracker}.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\bibitem{KT} K. Kohri and T. Terada, Semianalytic calculation of gravitational wave spectrum nonlinearly induced from primordial curvature perturbations, \href{https://doi.org/10.1103/PhysRevD.97.123532}{Phys. Rev. D \textbf{97}, 123532 (2018)}, \arx{1804.08577}.
+\bibitem{Dom} G. Domènech, Scalar induced gravitational waves review, \href{https://doi.org/10.3390/universe7110398}{Universe \textbf{7}, 398 (2021)}, \arx{2109.01398}.
+\bibitem{Cai} R.-G. Cai, S. Pi, S.-J. Wang and X.-Y. Yang, Resonant multiple peaks in the induced gravitational waves, \href{https://doi.org/10.1088/1475-7516/2019/05/013}{JCAP \textbf{05}, 013 (2019)}, \arx{1901.10152}.
+\bibitem{Pi} S. Pi and M. Sasaki, Gravitational waves induced by scalar perturbations with a lognormal peak, \href{https://doi.org/10.1088/1475-7516/2020/09/037}{JCAP \textbf{09}, 037 (2020)}, \arx{2005.12306}.
+\bibitem{Romero} A. Romero-Rodriguez et al., Search for a scalar induced stochastic gravitational wave background in the third LIGO--Virgo observing run, \href{https://doi.org/10.1103/PhysRevLett.128.051301}{Phys. Rev. Lett. \textbf{128}, 051301 (2022)}, \arx{2107.11660}.
+\bibitem{LISA} J. El Gammal et al., Reconstructing primordial curvature perturbations via scalar-induced gravitational waves with LISA, \href{https://doi.org/10.1088/1475-7516/2025/05/062}{JCAP \textbf{05}, 062 (2025)}, \arx{2501.11320}.
+\bibitem{Adshead} P. Adshead, K. D. Lozanov and Z. J. Weiner, Non-Gaussianity and the induced gravitational wave background, \href{https://doi.org/10.1088/1475-7516/2021/10/080}{JCAP \textbf{10}, 080 (2021)}, \arx{2105.01659}.
+\end{thebibliography}
+\endgroup
+\end{document}
