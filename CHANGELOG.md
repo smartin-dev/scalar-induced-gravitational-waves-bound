@@ -1,3 +1,13 @@
+# v0.1.1 · 19 December 2026
+
+**Archiving and licensing release**
+
+- Added `MIT` `LICENSE` file and license/ORCID metadata in `CITATION.cff` for Zenodo DOI archiving.
+- Refreshed root `SHA256SUMS`.
+- The manuscripts (`v0.1.0`), rational certificate and numerical outputs are unchanged.
+
+---
+
 # v0.1.0 · 16 December 2026
 
 **Open for scientific review**
