@@ -1,12 +1,14 @@
 # A sharp finite-band lower bound on scalar-induced gravitational waves
 
-**v0.1.0 · Open for scientific review**
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25428272.svg)](https://doi.org/10.5281/zenodo.25428272)
 
-**Project author and coordinator** — [Sergio Martín](https://github.com/smartin-dev)
+**v0.1.1 · Open for scientific review**
+
+**Project author and coordinator** — [Sergio Martín](https://github.com/smartin-dev) ([ORCID](https://orcid.org/0009-0004-6684-3235))
 
 How little gravitational-wave energy can a fixed amount of primordial curvature power produce in a given frequency band? This project proposes a sharp answer in an idealized radiation-era model. We invite independent checks of the proof, the numerical work and the physical assumptions.
 
-[Read the paper](paper/SIGW_octave_bound.pdf) · [Read the observational review](experiment/SIGW_observational_review.pdf) · [Report an error or counterexample](https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/issues/new/choose)
+[Read the paper](paper/SIGW_octave_bound.pdf) · [Discussion on alphaXiv](https://www.alphaxiv.org/abs/2612.scalar-induced-gravitational-waves-finite-band-bound) · [Read the observational review](experiment/SIGW_observational_review.pdf) · [Report an error or counterexample](https://github.com/smartin-dev/scalar-induced-gravitational-waves-bound/issues/new/choose)
 
 > **Research disclosure.** Sergio Martín initiated and coordinates the project. OpenAI’s ChatGPT generated the research analysis, mathematical derivation, implementation, literature review, figures and text. ChatGPT also ran the computational checks. Independent scientific verification is pending. This project makes no claim of priority or experimental detection.
 
